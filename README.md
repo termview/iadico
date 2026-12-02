@@ -6,6 +6,8 @@ IADICO uses Internet Archive, which offers a large amount of multimedia document
 In this paper, we first describe the creation of IADICO. As a use case, we analyze technical terms in IADICO from a chronological point of view based on document types, such as books, journals, newspapers or magazines.
 
 > [!TIP]
+> The **paper** can be found [here](coming soon)
+
 - The **paper** can be found [here](coming soon)
 
 - The **web interface** can be found [here](coming soon)
