@@ -5,7 +5,7 @@ We introduce **IADICO** (Internet Archive-based DIachronic COrpus), a novel corp
 IADICO uses Internet Archive, which offers a large amount of multimedia documents with metadata including time stamps. It also allows a dynamic keyword search and is convenient to create tailored datasets for specific research. 
 In this paper, we first describe the creation of IADICO. As a use case, we analyze technical terms in IADICO from a chronological point of view based on document types, such as books, journals, newspapers or magazines.
 
-[!TIP]
+> [!TIP]
 - The **paper** can be found [here](coming soon)
 
 - The **web interface** can be found [here](coming soon)
