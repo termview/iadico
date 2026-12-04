@@ -31,34 +31,34 @@ wget -r -H -nc -np -nH --cut-dirs=1 -A .txt -e robots=off -l1 -i ../astronomy.tx
 You can find the astronomy.txt list of document identifiers in the ./data/ids/astronomy.txt 
 
 # List of the 29 domains of IADICO (Downloaded on 18 Feb 2026)
-|  No |  Domain           | Texts  | En       | Download    |
-| :---|     :---          |   :--- | :---     | :--- |
-| 1   | AI                | 16,718  | 16,626  |
-| 2   | Agriculture       | 497,635 | 487,345 |
-| 3   | Architecture      | 73,968  | 72,908  |
-| 4   | Astronomy         |  21,628 | 21,291  |
-| 5   | Botany            |  41,603 | 40,305  |
-| 6   | Chemistry         |  81,019 | 80,646  |
-| 7   | Civil Engineering |  29,313 | 28,969  |
-| 8   | Computer Science  |  38,015 | 37,977  |
-| 9   | Christian Studies |  3,654  | 3,645   |
-| 10  | Dentistry         |  11,846 | 11,821  |
-| 11  | Earth Science     |  15,645 | 15,631  |
-| 12  | Economics         | 275,237 | 275,018 |
-| 13  | Elec Engineering  | 39,673  | 39,606  |
-| 14  | Genetics          |  17,088 | 16,990  |
-| 15  | Geography         |  47,224 | 46,378  |
-| 16 | Instrum Eng   | 3,411   | 3,280  |
-| 17 | Criminal Law  | 35,186  | 32,766 |
-| 18 | Library Sci   | 229,588 | 182,704|
-| 19 | Mathematics   | 219,304 | 123,675|
-| 20 | Mecha Eng     | 37,954  | 36,839 |
-| 21 | Medicine      | 227,484 |189,735 |
-| 22 | Meteorology   | 19,373  |18,293  |
-| 23 | NLP           | 3,198   |2,579   |
-| 24 | Nuclear Eng   | 7,364   | 6,799  |
-| 25 | Oceanology    | 66      |  57    |
-| 26 | Physics       | 231,328 | 137,233|
-| 27 | Psychology    | 95,518  | 86,271 |
-| 28 | Seismology    |  2,244  | 2,060  |
-| 29 | Zoology       | 44,682  | 27,240 |
+|  No |  Domain           | Texts  | En       | Download  |
+| :---|     :---          |   :--- | :---     | :---               |
+| 1   | AI                | 16,718  | 16,626  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 2   | Agriculture       | 497,635 | 487,345 |[Itemlist](https://drive.google.com/file/d/1ZukprqZa3QVKtnGo960gmhXn3lc5iZSg/view?usp=sharing) [Corpus]() [Embeddings]()           |
+| 3   | Architecture      | 73,968  | 72,908  |[Itemlist](https://drive.google.com/file/d/1KTtc5Eiv2oAc0H8qdEeHhVk5MhrWWZpa/view?usp=sharing) [Corpus]() [Embeddings]()|
+| 4   | Astronomy         |  21,628 | 21,291  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 5   | Botany            |  41,603 | 40,305  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 6   | Chemistry         |  81,019 | 80,646  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 7   | Civil Engineering |  29,313 | 28,969  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 8   | Computer Science  |  38,015 | 37,977  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 9   | Christian Studies |  3,654  | 3,645   |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 10  | Dentistry         |  11,846 | 11,821  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 11  | Earth Science     |  15,645 | 15,631  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 12  | Economics         | 275,237 | 275,018 |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 13  | Elec Engineering  | 39,673  | 39,606  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 14  | Genetics          |  17,088 | 16,990  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 15  | Geography         |  47,224 | 46,378  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 16 | Instrum Eng   | 3,411   | 3,280  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 17 | Criminal Law  | 35,186  | 32,766 |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 18 | Library Sci   | 229,588 | 182,704|[Itemlist]() [Corpus]() [Embeddings]()           |
+| 19 | Mathematics   | 219,304 | 123,675|[Itemlist]() [Corpus]() [Embeddings]()           |
+| 20 | Mecha Eng     | 37,954  | 36,839 |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 21 | Medicine      | 227,484 |189,735 |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 22 | Meteorology   | 19,373  |18,293  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 23 | NLP           | 3,198   |2,579   |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 24 | Nuclear Eng   | 7,364   | 6,799  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 25 | Oceanology    | 66      |  57    |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 26 | Physics       | 231,328 | 137,233|[Itemlist]() [Corpus]() [Embeddings]()           |
+| 27 | Psychology    | 95,518  | 86,271 |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 28 | Seismology    |  2,244  | 2,060  |[Itemlist]()[Corpus]() [Embeddings]()           |
+| 29 | Zoology       | 44,682  | 27,240 |[Itemlist]()[Corpus]() [Embeddings]()           |
