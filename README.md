@@ -60,5 +60,5 @@ You can find the astronomy.txt list of document identifiers in the ./data/ids/as
 | 25 | Oceanology    | 66      |  57    |[Itemlist](https://drive.google.com/file/d/1mogqAsINJ79M40XVEPjvRr7w4wipmcOi/view?usp=sharing) [Corpus]() [Embeddings]()           |
 | 26 | Physics       | 231,328 | 137,233|[Itemlist](https://drive.google.com/file/d/1eKbKRNu6F3WluHqRkCUC9I6Xi10KbKv4/view?usp=sharing) [Corpus]() [Embeddings]()           |
 | 27 | Psychology    | 95,518  | 86,271 |[Itemlist](https://drive.google.com/file/d/1rDg3YMCfY5LIC0h_0aKYCksotopbJBRW/view?usp=sharing) [Corpus]() [Embeddings]()           |
-| 28 | Seismology    |  2,244  | 2,060  |[Itemlist]()[Corpus]() [Embeddings]()           |
-| 29 | Zoology       | 44,682  | 27,240 |[Itemlist](https://drive.google.com/file/d/1UmuNCFb1g8kQJiNQ7BlUDgcNPYJoB-gA/view?usp=sharing)[Corpus]() [Embeddings]()           |
+| 28 | Seismology    |  2,244  | 2,060  |[Itemlist]() [Corpus]() [Embeddings]()           |
+| 29 | Zoology       | 44,682  | 27,240 |[Itemlist](https://drive.google.com/file/d/1UmuNCFb1g8kQJiNQ7BlUDgcNPYJoB-gA/view?usp=sharing) [Corpus]() [Embeddings]()           |
